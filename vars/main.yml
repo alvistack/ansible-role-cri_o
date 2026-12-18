@@ -16,6 +16,7 @@
 
 _cri_o_version: "{{ __cri_o_version[kube_release] }}"
 __cri_o_version:
+  "1.38": 1.38.0~dev0
   "1.37": 1.37.5
   "1.36": 1.36.10
   "1.35": 1.35.13
